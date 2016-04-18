@@ -1,0 +1,3 @@
+## Coding ethics
+
+## Coding style
