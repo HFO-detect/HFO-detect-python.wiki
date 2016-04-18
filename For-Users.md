@@ -1,3 +1,1 @@
-## Library structure
-
 ## Library API
