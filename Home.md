@@ -5,4 +5,6 @@ This library is intended for anyone who is interested in high-frequency oscillat
 The library is distributed under BSD 3.0 licence.
 
 Please continue to any of these links:
+* [For users](https://github.com/HFO-detect/HFO-detect-python/wiki/For-Users)
 * [For developers](https://github.com/HFO-detect/HFO-detect-python/wiki/For-Developers/)
+
