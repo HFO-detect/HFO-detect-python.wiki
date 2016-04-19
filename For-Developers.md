@@ -21,6 +21,7 @@ To help distinguish users between properties and methods, both should be careful
 
 ### Code structure and comments
 Each module should contain clearly differentiated sections: imports, classes, functions. PEP8 recommendation is this:
+
 `# -----------------------------------------------------------------------------
 # Code section
 # -----------------------------------------------------------------------------`
