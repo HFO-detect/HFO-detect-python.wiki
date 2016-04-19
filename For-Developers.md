@@ -21,9 +21,11 @@ To help distinguish users between properties and methods, both should be careful
 
 ### Code structure and comments
 Each module should contain clearly differentiated sections: imports, classes, functions. PEP8 recommendation is this:
-`# -----------------------------------------------------------------------------
+`
+# -----------------------------------------------------------------------------
 # Code section
-# -----------------------------------------------------------------------------`
+# -----------------------------------------------------------------------------
+`
 
 The imports section should always be the first one and the imports sohuld be in the following order:
 * native Python modules
