@@ -22,11 +22,11 @@ To help distinguish users between properties and methods, both should be careful
 ### Code structure and comments
 Each module should contain clearly differentiated sections: imports, classes, functions. PEP8 recommendation is this:
 
-`   
-    # -------------------------------------------------  
-    # Code section  
-    # -------------------------------------------------  
-`
+```   
+# -------------------------------------------------  
+# Code section  
+# -------------------------------------------------  
+```
 
 The imports section should always be the first one and the imports sohuld be in the following order:
 * native Python modules
@@ -36,7 +36,7 @@ The imports section should always be the first one and the imports sohuld be in 
 Docstring of the module should be before the import section.
 
 Subsections in classes and functions will be done like this:
-`    
+```
     class A(object):
         """Docstring..."""
 
@@ -53,10 +53,10 @@ Subsections in classes and functions will be done like this:
         # -----------
         def bar1(self):
             pass
-`
+```
 
 Comments should always start with a capital letter and end with a dot:
-`    
+```  
        # We do this because we need to.\n
        self.do_this()
-`
+```
