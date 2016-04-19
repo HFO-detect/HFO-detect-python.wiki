@@ -23,9 +23,9 @@ To help distinguish users between properties and methods, both should be careful
 Each module should contain clearly differentiated sections: imports, classes, functions. PEP8 recommendation is this:
 
 ```   
-# -------------------------------------------------  
+# -----------------------------------------------------------------------------  
 # Code section  
-# -------------------------------------------------  
+# -----------------------------------------------------------------------------  
 ```
 
 The imports section should always be the first one and the imports sohuld be in the following order:
@@ -37,26 +37,26 @@ Docstring of the module should be before the import section.
 
 Subsections in classes and functions will be done like this:
 ```
-    class A(object):
-        """Docstring..."""
+class A(object):
+    """Docstring..."""
 
-        # Foo methods
-        # -----------
-        def foo1(self):
-            pass
+    # Foo methods
+    # -----------
+    def foo1(self):
+        pass
 
-        def foo2(self):
-            pass
+    def foo2(self):
+        pass
 
 
-        # Bar methods
-        # -----------
-        def bar1(self):
-            pass
+    # Bar methods
+    # -----------
+    def bar1(self):
+        pass
 ```
 
 Comments should always start with a capital letter and end with a dot:
 ```  
-       # We do this because we need to.\n
-       self.do_this()
+# We do this because we need to.\n
+self.do_this()
 ```
