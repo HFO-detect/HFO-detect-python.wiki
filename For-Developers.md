@@ -36,7 +36,8 @@ The imports section should always be the first one and the imports sohuld be in 
 Docstring of the module should be before the import section.
 
 Subsections in classes and functions will be done like this:
-`    class A(object):
+`    
+    class A(object):
         """Docstring..."""
 
         # Foo methods
@@ -51,8 +52,11 @@ Subsections in classes and functions will be done like this:
         # Bar methods
         # -----------
         def bar1(self):
-            pass`
+            pass
+`
 
 Comments should always start with a capital letter and end with a dot:
-`    # We do this because we need to.
-       self.do_this()`
+`    
+       # We do this because we need to.\n
+       self.do_this()
+`
