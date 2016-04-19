@@ -20,3 +20,36 @@ Each module should have a docstring that briefly describes its purpose.
 To help distinguish users between properties and methods, both should be carefully named: properties should clearly be nouns, methods should clearly be verbs. (i.e. - compute_LL())
 
 ### Code structure and comments
+Each module should contain clearly differentiated sections: imports, classes, functions. PEP8 recommendation is this:
+`# -----------------------------------------------------------------------------
+# Code section
+# -----------------------------------------------------------------------------`
+
+The imports section should always be the first one and the imports sohuld be in the following order:
+* native Python modules
+* third-party modules (numpy, scipy, etc.)
+* pyhfo-detect modules
+
+Docstring of the module should be before the import section.
+
+Subsections in classes and functions will be done like this:
+`class A(object):
+    """Docstring..."""
+
+    # Foo methods
+    # -----------
+    def foo1(self):
+        pass
+
+    def foo2(self):
+        pass
+
+
+    # Bar methods
+    # -----------
+    def bar1(self):
+        pass`
+
+Comments should always start with a capital letter and end with a dot:
+`# We do this because we need to.
+self.do_this()`
